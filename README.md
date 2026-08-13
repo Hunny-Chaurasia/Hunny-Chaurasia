@@ -1,3 +1,83 @@
+<h1 align="center">Hi there, I'm Hunny Chaurasia 👋</h1>
+<p align="center">
+  <b>BCA Student | AI & ML Enthusiast | IoT Learner | Developer & Creative Thinker</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pronouns-she%2Fher-ff69b4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Location-New%20Delhi%2C%20India-blue?style=for-the-badge" />
+</p>
+
+---
+
+### 🌟 About Me
+
+I am passionate about blending technology, creativity, and innovation to build meaningful digital experiences and smart solutions.
+
+* 🔭 **Currently Learning:** AI/ML, Full Stack Development, and Advanced DSA
+* ⚙️ **Working On:** AI-powered and automation-based smart projects
+* 🎨 **Passionate About:** Digital design, UI/UX thinking, and visual storytelling
+* 💡 **Interests:** Artificial Intelligence, IoT, Wellness Tech, and Smart Systems
+* 🤝 **Open to Collaborate:** Innovative tech projects, Python, Web Dev, and IoT
+
+---
+
+### 🛠️ Technical Skills & Tools
+
+| Category | Technologies / Tools |
+| :--- | :--- |
+| **Languages** | `C` `C++` `Python` `JavaScript` `Java` `HTML5` `CSS3` |
+| **Core Concepts** | Data Structures & Algorithms, OOPs, DBMS, Computer Networks |
+| **Web & UI/UX** | Responsive Design, Frontend UI, Visual Storytelling, Canva |
+| **Tools & Databases** | `Git` `GitHub` `VS Code` `MySQL` `Power BI` `Tinkercad` `Excel` |
+
+---
+
+### 🚀 Featured Projects
+
+> 🤖 **Motion Mentor**  
+> An AI-powered fitness & meditation platform featuring personalized wellness tracking, AI chatbot assistance, and brain-training memory games.
+
+> 🎨 **Contrast Color Generator**  
+> A lightweight frontend utility tool that generates optimized contrasting color combinations for accessible UI/UX design.
+
+> 🎮 **Rock Paper Scissors**  
+> An interactive JavaScript browser game with real-time score tracking and responsive layout.
+
+> 🍽️ **Restaurant Landing Page**  
+> A modern, responsive frontend project focused on clean UI and user engagement.
+
+---
+
+### 📈 Current Learning Focus & Goals
+
+- [x] C / C++ & Fundamentals
+- [/] Advanced Data Structures & Algorithms
+- [/] Artificial Intelligence & Machine Learning
+- [/] Full Stack Web Development
+
+---
+
+### 📫 Connect With Me
+
+<p left>
+  <a href="https://www.linkedin.com/in/hunny-chaurasia-a792a532b/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/hunnycreates" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:chaurasiahunny2005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>“Building technology with creativity, innovation, and purpose.”</i>
+</p>
+
 # Hi there, I'm Hunny Chaurasia
 
 BCA Student | AI & ML Enthusiast | IoT Learner | Artist & Creative Thinker | Tech Explorer

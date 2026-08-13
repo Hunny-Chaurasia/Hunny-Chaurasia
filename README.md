@@ -1,3 +1,34 @@
+<div align="center">
+
+  <!-- Glitch Banner Header -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=00F3FF&center=true&vcenter=true&random=false&width=600&height=70&lines=SYSTEM.INIT();;HI%2C+I'M+HUNNY+CHAURASIA;CREATIVE+TECH+EXPLORER" alt="Glitch Header" />
+
+  <p align="center">
+    <b>BCA Student | AI & ML Enthusiast | IoT Learner | Artist & Creative Thinker</b>
+  </p>
+
+  <!-- Cyberpunk Badges -->
+  <p align="center">
+    <img src="https://img.shields.io/badge/PRONOUNS-SHE%2FHER-ff007f?style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/LOCATION-NEW%20DELHI%2C%20INDIA-00f3ff?style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/STATUS-SYSTEM_ONLINE-00ff66?style=for-the-badge&logoColor=white" />
+  </p>
+
+</div>
+
+<br/>
+
+<!-- Glassmorphism Card Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-db03ce80-a425-11eb-83f2-1a4821214088.gif" width="100%">
+
+## 🔮 // ABOUT ME
+
+```yaml
+user: "Hunny Chaurasia"
+role: "Tech Explorer & Developer"
+mission: "Blending technology, creativity, and innovation to build smart solutions."
+focus: ["Artificial Intelligence", "Machine Learning", "IoT", "Web Dev", "UI/UX"]
+
 <h1 align="center">Hi there, I'm Hunny Chaurasia 👋</h1>
 <p align="center">
   <b>BCA Student | AI & ML Enthusiast | IoT Learner | Developer & Creative Thinker</b>

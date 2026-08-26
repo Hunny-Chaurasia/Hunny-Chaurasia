@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=HUNNY%20CHAURASIA&fontSize=48&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=BCA%20Student%20%7C%20AI%20%26%20ML%20Enthusiast%20%7C%20IoT%20Learner%20%7C%20Artist&descAlignY=58&descSize=18&descColor=B983FF" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=%3E+Building+technology+with+creativity...;%3E+innovation+and+purpose.;%3E+AI+%2F+ML+%2F+IoT+%2F+Full-Stack+%2F+Design" />
+<!-- <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=%3E+Building+technology+with+creativity...;%3E+innovation+and+purpose.;%3E+AI+%2F+ML+%2F+IoT+%2F+Full-Stack+%2F+Design" /> -->
 
 <br/>
 
